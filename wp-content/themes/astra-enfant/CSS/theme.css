@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+/* Import de la font Syne depuis Google Fonts et on l'applique sur tous les éléments de la page */
+
+body * {
+   font-family: 'Syne', sans-serif;
+}
+h1 {
+    color: #3B8E46;
+    font-weight: 800;
+    font-size: 38px;
+}
+h2 {
+    color: #3B8E46;
+    font-weight: 800;
+    font-size: 30px;
+}
+h3 {
+    color: #3B8E46;
+    font-weight: 700;
+    font-size: 30px;
+}
+p {
+   color: #000000;
+   font-weight: 400;
+   font-size: 20;
+}
+
+/*** Menu* **/
+.header-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding-top: 31px;
+    padding-bottom: 30px;
+    padding-left: 37px;
+    margin: 0;
+    background-color: white;
+}
+
+.logo img {
+    height: auto;
+    width: 201px;
+    display: block;
+}
+
+.menu {
+    list-style: none; 
+    display: flex; 
+    gap: 60px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black; /* couleur temporaire, on ajustera avec la maquette */
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.menu .bouton-nav a {
+    background-color: #DC9F96;
+    color: white;
+    padding: 30px 61px 31px 61px;
+    border-radius: none;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu .bouton-nav a:hover {
+    background-color: #C02E44;
+}
