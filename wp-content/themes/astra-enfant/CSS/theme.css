@@ -70,3 +70,28 @@ p {
 .menu .bouton-nav a:hover {
     background-color: #C02E44;
 }
+
+/*** Footer ***/
+.footer-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.site-footer {
+    margin: 0;
+    padding: 0;
+}
+
+.footer-mentions {
+    text-align: center;
+    padding: 20px 0 21px 0;
+    background-color: white;
+}
+
+.footer-mentions a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+}
