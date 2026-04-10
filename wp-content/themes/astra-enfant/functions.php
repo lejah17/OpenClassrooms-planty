@@ -16,7 +16,7 @@ add_action( 'wp_enqueue_scripts', function() {
     );
 
     // Charger le CSS du thème enfant
-    wp_enqueue_style('theme-style', get_stylesheet_directory_uri() . '/css/theme.css');
+    wp_enqueue_style('theme-style', get_stylesheet_directory_uri() . '/CSS/theme.css');
 }
 );
 

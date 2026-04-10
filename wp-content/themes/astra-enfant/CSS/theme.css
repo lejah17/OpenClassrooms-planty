@@ -30,11 +30,14 @@ p {
     display: flex;
     justify-content: space-between; 
     align-items: center; 
-    padding-top: 31px;
-    padding-bottom: 30px;
+    height: 60px;
     padding-left: 37px;
-    margin: 0;
+    margin-bottom: 70px;
     background-color: white;
+}
+
+.main-nav {
+    height: 100%;
 }
 
 .logo img {
@@ -49,25 +52,40 @@ p {
     gap: 60px;
     margin: 0;
     padding: 0;
+   align-items: center;
+   height: 100%;
+}
+
+.menu li {
+    display: flex;
+    height: 100%;
+    align-items: center;
 }
 
 .menu a {
     text-decoration: none;
-    color: black; /* couleur temporaire, on ajustera avec la maquette */
+    color: black; 
     font-weight: 400;
     font-size: 16px;
 }
 
-.menu .bouton-nav a {
+.bouton-nav {
     background-color: #DC9F96;
+}
+
+.menu .bouton-nav a {
     color: white;
-    padding: 30px 61px 31px 61px;
     border-radius: none;
     font-weight: 600;
     text-decoration: none;
+    padding-right: 61px;
+    padding-left: 61px;
+    display: flex;
+    align-items: center;
+    height: 100%;
 }
 
-.menu .bouton-nav a:hover {
+.bouton-nav:hover {
     background-color: #C02E44;
 }
 

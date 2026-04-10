@@ -1,6 +1,3 @@
-<?php
-?>
-
 <?php astra_content_bottom(); ?>
 
         </div> <!-- ast-container -->
