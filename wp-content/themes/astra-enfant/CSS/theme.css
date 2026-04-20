@@ -22,7 +22,20 @@ h3 {
 p {
    color: #000000;
    font-weight: 400;
-   font-size: 20;
+   font-size: 20px;
+}
+
+/*** Background **/
+.page-beige .footer-banner {
+    background-color: #ECE2DA;
+}
+
+.page-blanche .footer-banner {
+    background-color: white;
+}
+
+.page-verte .footer-banner {
+    background-color: #3B8E46;
 }
 
 /*** Menu* **/
@@ -30,9 +43,8 @@ p {
     display: flex;
     justify-content: space-between; 
     align-items: center; 
-    height: 60px;
+    height: 80px;
     padding-left: 37px;
-    margin-bottom: 70px;
     background-color: white;
 }
 
@@ -75,7 +87,7 @@ p {
 
 .menu .bouton-nav a {
     color: white;
-    border-radius: none;
+    border-radius: 0;
     font-weight: 600;
     text-decoration: none;
     padding-right: 61px;
@@ -88,6 +100,15 @@ p {
 .bouton-nav:hover {
     background-color: #C02E44;
 }
+
+.menu .current-menu-item > a {
+    font-weight: 500;
+}
+
+.menu a:hover {
+    font-weight: 500;
+}
+
 
 /*** Footer ***/
 .footer-banner img {
@@ -112,4 +133,85 @@ p {
     color: black;
     font-size: 16px;
     font-weight: 400;
+}
+
+/*** CSS additionnel ****/
+.wpforms-submit-container {
+display: flex;
+justify-content: center;
+}
+
+.wpforms-form input[type="text"],
+.wpforms-form input[type="email"],
+.wpforms-form textarea {
+width: 100%;
+max-width: 100% !important;
+}
+
+
+.wpforms-form button.wpforms-submit {
+display: block !important;
+padding: 9px 73px 9px 72px !important;
+background-color: #E0B9B4;
+color: #ffffff;
+border-radius: 5px;
+font-size: 15px !important;
+border: none;
+}
+
+.wpforms-form button.wpforms-submit:hover {
+background-color: #C02E44 !important;
+}
+
+
+.page-id-45 {
+    background-color: #3B8E46;
+}
+
+.page-id-45 footer {
+    display: none;
+}
+
+page-id-100 .footer-banner {
+	background-color: #ffffff;
+}
+
+	
+.form-columns {
+    display: flex;
+    gap: 40px;
+}
+
+.form-columns label {
+	color: white;
+	size: 20px;
+}
+
+.form-left,
+.form-right {
+    width: 50%;
+}
+
+.form-columns {
+    position: relative;
+}
+
+.form-columns::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: white;
+}
+
+.form-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.taste-cards {
+	 word-wrap: break-word; 
 }

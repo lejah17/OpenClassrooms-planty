@@ -23,7 +23,7 @@
 
         <div class="logo">
             <a href="<?php echo home_url(); ?>">
-                <img src="http://localhost:10013/wp-content/uploads/2026/04/Logo-3.png" alt="Planty">
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/logo/Logo.png" alt="Logo Planty">
             </a>
         </div>
 

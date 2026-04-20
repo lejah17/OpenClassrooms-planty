@@ -8,7 +8,7 @@
 <footer id="site-footer" class="site-footer">
 
     <div class="footer-banner">
-        <img src="http://localhost:10013/wp-content/uploads/2026/04/Banniere-footer.png" alt="Bannière Planty">
+        <img src="<?php echo get_stylesheet_directory_uri(); ?>/elements-graphiques/banniere-footer.png" alt="Bannière Planty">
     </div>
 
     <div class="footer-mentions">

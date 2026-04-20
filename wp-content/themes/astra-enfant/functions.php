@@ -27,3 +27,21 @@ function planty_register_menus() {
     ) );
 }
 add_action( 'init', 'planty_register_menus' );
+
+// Générer la couleur d'arrière-plan
+function planty_body_classes( $classes ) {
+    if ( is_page('accueil') ) {
+        $classes[] = 'page-blanche';
+    }
+
+    if ( is_page('nous-rencontrer') ) {
+        $classes[] = 'page-beige';
+    }
+
+    if ( is_page('commander') ) {
+        $classes[] = 'page-verte';
+    }
+
+    return $classes;
+}
+add_filter( 'body_class', 'planty_body_classes' );
