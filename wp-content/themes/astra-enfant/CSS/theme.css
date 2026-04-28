@@ -189,10 +189,6 @@ page-id-100 .footer-banner {
 	background-color: #ffffff;
 }
 
-.grid-can {
-    position: relative;
-}
-
 /*** Page Commander **/
 .page-id-45 {
     background-color: #3B8E46;
@@ -205,12 +201,13 @@ page-id-100 .footer-banner {
 /*********** Formulaire ********/
 .page-verte .divider {
     margin-bottom: 40px;
+    background-color: #ffffff;
 }
 .page-verte .produits-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-auto-rows: auto;
-    gap: 30px;
+    gap: 20px;
     margin: auto;
 }
 
@@ -256,19 +253,19 @@ page-id-100 .footer-banner {
 }
 
 .page-verte .produit-fraise {
-    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/jeremy-bezanger-0QgbyZdhX7k-unsplash-1.png");
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/fraise.png");
 }
 
 .page-verte .produit-pamplemousse {
-    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/estudio-bloom-tOitjphtIXU-unsplash-1.png");
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/pamplemousse.png");
 }
 
 .page-verte .produit-framboise {
-    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/rodion-kutsaev-4k8xEFW4_3Q-unsplash-1.png");
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/framboise.png");
 }
 
 .page-verte .produit-citron {
-    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/estudio-bloom-ezqnxsqUZ80-unsplash-1.png");
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/citron.png");
 }
 
 .page-verte .quantite {
