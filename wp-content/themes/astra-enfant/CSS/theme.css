@@ -154,6 +154,10 @@ p {
 	word-wrap: break-word;
 }
 
+.taste-cards h3 {
+	font-size: 48px;
+}
+
 /*********** Formulaire ********/
 .wpforms-submit-container {
 display: flex;
@@ -393,7 +397,7 @@ input[type="number"] {
     }
 
     .taste-cards h3 {
-        font-size: 20px;
+        font-size: 45px;
     }
 
     /*** Page Commander **/
@@ -436,6 +440,7 @@ input[type="number"] {
         display: flex; 
         flex-direction: column;
         gap: 20px;
+        align-items: center;
     }
 
     .page-verte .form-left,
@@ -510,6 +515,11 @@ input[type="number"] {
         font-size: 14px;
     }
 
+    /*** Page d'accueil ***/
+    .ce-quils-en-pensent h2 {
+        width: calc(100% - 50px)
+    }
+
     /*** Page Commander **/
     .page-verte .titre-section {
         color:#ffffff;
@@ -520,11 +530,11 @@ input[type="number"] {
         grid-template-columns: 4fr 1fr;
         gap: 20px;
         width: 100%;
-        margin: 40px 10px 40px 10px;
+        margin: 40px 0 40px 0;
     }
 
     .page-verte .produit-titre {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     /* Colonne 1 */
@@ -557,6 +567,7 @@ input[type="number"] {
         display: flex; 
         flex-direction: column;
         gap: 20px;
+        align-items: center;
     }
 
     .page-verte .titre-colonne-droite,
@@ -584,7 +595,7 @@ input[type="number"] {
 
 }
 
-@media (max-width: 445px) {
+@media (max-width: 480px) {
     h1 {
         font-size: 22px;
     }
