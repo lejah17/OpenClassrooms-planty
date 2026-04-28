@@ -68,6 +68,19 @@ p {
    height: 100%;
 }
 
+/*** Ordre menu ***/
+.menu li:nth-child(1) {
+    order: 1;
+}
+
+.menu li:nth-child(2) {
+    order: 3;
+}
+
+.menu li:nth-child(3) {
+    order: 2;
+}
+
 .menu li {
     display: flex;
     height: 100%;
@@ -136,6 +149,12 @@ p {
 }
 
 /*** CSS additionnel ****/
+/*** Page d'accueil **/
+.taste-cards {
+	word-wrap: break-word;
+}
+
+/*********** Formulaire ********/
 .wpforms-submit-container {
 display: flex;
 justify-content: center;
@@ -147,7 +166,6 @@ justify-content: center;
 width: 100%;
 max-width: 100% !important;
 }
-
 
 .wpforms-form button.wpforms-submit {
 display: block !important;
@@ -163,40 +181,137 @@ border: none;
 background-color: #C02E44 !important;
 }
 
-
-.page-id-45 {
-    background-color: #3B8E46;
-}
-
-.page-id-45 footer {
-    display: none;
-}
-
 page-id-100 .footer-banner {
 	background-color: #ffffff;
 }
 
-	
-.form-columns {
-    display: flex;
-    gap: 40px;
-}
-
-.form-columns label {
-	color: white;
-	size: 20px;
-}
-
-.form-left,
-.form-right {
-    width: 50%;
-}
-
-.form-columns {
+.grid-can {
     position: relative;
 }
 
-.form-columns::before {
+/*** Page Commander **/
+.page-id-45 {
+    background-color: #3B8E46;
+}
+
+.page-id-45 footer .footer-banner {
+    display: none;
+}
+
+/*********** Formulaire ********/
+.page-verte .divider {
+    margin-bottom: 40px;
+}
+.page-verte .produits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: auto;
+    gap: 30px;
+    margin: auto;
+}
+
+.page-verte .produit-fraise, 
+.page-verte .produit-pamplemousse, 
+.page-verte .produit-framboise, 
+.page-verte .produit-citron {
+    background-size: cover;
+    background-position: center;
+    height: 130px;
+    width: 190px;
+    border-radius: 0px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    grid-row: 1;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.page-verte .produit-fraise p, 
+.page-verte .produit-pamplemousse p, 
+.page-verte .produit-framboise p, 
+.page-verte .produit-citron p {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+
+.page-verte .produit-framboise  {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.page-verte .produit-titre {
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    word-wrap: break-word;
+    text-align: center;
+}
+
+.page-verte .produit-fraise {
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/jeremy-bezanger-0QgbyZdhX7k-unsplash-1.png");
+}
+
+.page-verte .produit-pamplemousse {
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/estudio-bloom-tOitjphtIXU-unsplash-1.png");
+}
+
+.page-verte .produit-framboise {
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/rodion-kutsaev-4k8xEFW4_3Q-unsplash-1.png");
+}
+
+.page-verte .produit-citron {
+    background-image: url("http://localhost:10013/wp-content/uploads/2026/04/estudio-bloom-ezqnxsqUZ80-unsplash-1.png");
+}
+
+.page-verte .quantite {
+    text-align: center;
+    margin-top: 10px;
+    grid-row: 2;
+    text-align: center;
+}
+
+.page-verte .quantite input[type="number"] {
+    width: 39px;
+    height: 56px;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 0;
+    border: none;
+}
+
+/* Chrome, Safari, Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.page-verte .form-columns {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.page-verte .form-left,
+.page-verte .form-right {
+    width: 50%;
+    position: relative;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.page-verte .form-columns::before {
     content: "";
     position: absolute;
     left: 50%;
@@ -206,12 +321,306 @@ page-id-100 .footer-banner {
     background-color: white;
 }
 
-.form-submit {
-    display: flex;
-    justify-content: center;
-    margin-top: 30px;
+.page-verte label {
+    color: white;
+    font-weight: 400;
+    font-size: 20px;
+    display: block;
+    margin-bottom: -20px;
 }
 
-.taste-cards {
-	 word-wrap: break-word; 
+.page-verte input[type="text"],
+.page-verte input[type="email"],
+.page-verte input[type="number"] {
+    width: 100%;
+    height: 70px;
+    background: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.page-verte .titre-colonne-droite, 
+.page-verte .titre-colonne-gauche {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.page-verte .infos-grid,
+.page-verte .livraison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.page-verte .bouton-commander {
+    background: #E0B9B4;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    margin: auto;
+}
+
+.page-verte .bouton-commander :hover {
+    background: #C02E44;
+    color: white;
+}
+
+
+/*** Media queries **/
+/* Responsive tablette */
+@media (min-width: 769px) and (max-width: 1024px) {
+    h1 {
+        font-size: 28px !important;
+    }
+
+    h2, h3 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .taste-cards h3 {
+        font-size: 20px;
+    }
+
+    /*** Page Commander **/
+    .wpcf7-form init {
+        width: 100%;
+    }
+
+    /* Grille des produits */
+    .page-verte .produits-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        display: grid;
+        grid-auto-rows: auto;
+        margin: 0 auto;
+        justify-items: center;
+        width: 100%;
+    }
+
+    .page-verte .produit-fraise,
+    .page-verte .produit-pamplemousse,
+    .page-verte .produit-framboise,
+    .page-verte .produit-citron {
+        width: 166px;
+        height: auto;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+        word-wrap: break-word;
+        word-break: break-all; 
+    }
+
+    /* Quantités */
+    .page-verte .quantite {
+        grid-row: auto;
+    }
+
+    /* Formulaire */
+    .page-verte .form-columns {
+        display: flex; 
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .page-verte .form-left,
+    .page-verte .form-right {
+        width: 100%;
+    }
+
+    .page-verte .infos-grid,
+    .page-verte .livraison-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .page-verte .form-columns::before {
+        display: none;
+    }
+
+}
+
+/* Responsive mobile */
+@media (max-width: 769px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    h2, h3 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .taste-cards h3 {
+        font-size: 30px;
+    }
+
+    /* Header sur deux lignes */
+    .header-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 10px;
+        gap: 20px;
+        height: 120px;
+    }
+
+    /* Menu plus compact */
+    .menu {
+        display: flex;
+        gap: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center; 
+    }
+
+    .logo img {
+        width: 200px;
+        height: auto;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .menu .bouton-nav a {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+
+    /*** Page Commander **/
+    .page-verte .titre-section {
+        color:#ffffff;
+    }
+
+    .page-verte .produits-grid {
+        display: grid;
+        grid-template-columns: 4fr 1fr;
+        gap: 20px;
+        width: 100%;
+        margin: 40px 10px 40px 10px;
+    }
+
+    .page-verte .produit-titre {
+        font-size: 16px;
+    }
+
+    /* Colonne 1 */
+    .page-verte .produit-fraise,
+    .page-verte .produit-pamplemousse,
+    .page-verte .produit-framboise,
+    .page-verte .produit-citron {
+        width: 55%;
+        height: auto;
+        grid-column: 1; 
+        grid-row: auto;
+        margin: auto;
+        padding: 35px 25px 35px 25px;
+    }
+
+    .page-verte .produit-framboise {
+        padding: 35px;
+    }
+
+    /* Colonne 2 */
+    .page-verte .quantite {
+        grid-column: 2;
+        grid-row: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .page-verte .form-columns {
+        display: flex; 
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .page-verte .titre-colonne-droite,
+    .page-verte .titre-colonne-gauche {
+        font-size: 22px;
+    }
+
+    .page-verte label {
+        font-size: 20px;
+    }
+
+    .page-verte .form-left,
+    .page-verte .form-right {
+        width: 100%;
+    }
+
+    .page-verte .infos-grid,
+    .page-verte .livraison-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .page-verte .form-columns::before {
+        display: none;
+    }
+
+}
+
+@media (max-width: 445px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    h2, h3 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .page-verte .produit-fraise,
+    .page-verte .produit-citron {
+        padding: 35px 5px 35px 5px;
+    }
+
+    .page-verte .produit-pamplemousse,
+    .page-verte .produit-framboise {
+        padding: 35px 8px 35px 8px;
+    }
+
+    .page-verte .produit-titre {
+        font-size: 14px;
+    }
+
+    .page-verte .titre-section {
+        font-size: 20px;
+    }
+
+    .page-verte .titre-colonne-droite,
+    .page-verte .titre-colonne-gauche {
+        font-size: 20px;
+    }
+
+    .page-verte label {
+        font-size: 18px;
+    }
 }

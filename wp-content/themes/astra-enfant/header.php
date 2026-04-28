@@ -39,6 +39,3 @@
 </header>
 
 <?php astra_header_after(); ?>
-
-<div id="content" class="site-content">
-    <div class="ast-container">
