@@ -1,3 +1,2 @@
 <?php
 // Silence is golden.
-echo('test bis');

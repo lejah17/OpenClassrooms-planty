@@ -22,20 +22,20 @@
     <div class="header-container">
 
         <div class="logo">
-            <a href="<?php echo home_url(); ?>">
+            <a href="<?php echo home_url(); ?>"> <!-- renvoi à la page d'accueil -->
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/logo/Logo.png" alt="Logo Planty">
             </a>
         </div>
 
-        <nav class="main-nav">
-            <?php wp_nav_menu( array(
+        <nav class="main-nav"> 
+            <?php wp_nav_menu( array( 
                 'theme_location' => 'header',
                 'container'      => false,
                 'menu_class'     => 'menu',
-            ) ); ?>
+            ) ); ?> <!-- affichage du menu depuis l'emplacement déclaré dans functions.php-->
         </nav>
 
     </div>
 </header>
 
-<?php astra_header_after(); ?>
+<?php astra_header_after(); ?> <!-- ajout du contenu après le header-->

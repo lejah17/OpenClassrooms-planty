@@ -2,20 +2,20 @@
 
 add_action( 'wp_enqueue_scripts', function() {
 
-    // Charger le style du thème parent Astra
+    // Charger le style du thème parent Astra, en héritage
     wp_enqueue_style(
         'astra-parent-style',
         get_template_directory_uri() . '/style.css'
     );
 
-    // Charger le style du thème enfant
+    // Charger le style du thème enfant, surcharge le parent
     wp_enqueue_style(
         'astra-child-style',
         get_stylesheet_uri(),
         array('astra-parent-style')
     );
 
-    // Charger le CSS du thème enfant
+    // Charger le CSS du thème enfant, custom
     wp_enqueue_style('theme-style', get_stylesheet_directory_uri() . '/CSS/theme.css');
 }
 );
@@ -24,12 +24,12 @@ add_action( 'wp_enqueue_scripts', function() {
 function planty_register_menus() {
     register_nav_menus( array(
         'header' => 'Menu principal du header',
-    ) );
+    ) ); /// Emplacement du menu
 }
 add_action( 'init', 'planty_register_menus' );
 
-// Générer la couleur d'arrière-plan des pages
-/// $classes : tableau de WordPress qui contient déjà toutes les classes par défaut du <body> (home, page, logged-in, etc.).
+// Permet de générer la couleur d'arrière-plan des pages
+/// $classes : tableau WordPress qui contient les classes par défaut du <body>.
 function planty_body_classes( $classes ) {
     if ( is_page(100) ) {
         /// Ajouter la classe CSS page-blanche au <body> sur cette page
@@ -48,8 +48,9 @@ function planty_body_classes( $classes ) {
 
     return $classes;
 }
-add_filter( 'body_class', 'planty_body_classes' );
+add_filter( 'body_class', 'planty_body_classes' ); 
 
+// Chargement de CF7 uniquement sur la page "Commander" (évite l'application du CSS sur les autres pages)
 function rjs_lwp_contactform_css_js() {
     if( is_page(45) ) {
         wp_enqueue_script('contact-form-7');
